@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" verbose="0">
+  <test thread-count="5" name="Test1(failed)" verbose="0">
+    <classes>
+      <class name="tc_buyFish">
+        <methods>
+          <include name="testNavigateToFishCategory"/>
+          <include name="testSelectAngelfishProduct"/>
+          <include name="afterClass"/>
+          <include name="setUp"/>
+          <include name="testAddFishToCart"/>
+          <include name="testSelectFishItem"/>
+        </methods>
+      </class> <!-- tc_buyFish -->
+    </classes>
+  </test> <!-- Test1(failed) -->
+  <test thread-count="5" name="Test2(failed)" verbose="0">
+    <classes>
+      <class name="tc_buyDogs">
+        <methods>
+          <include name="testSelectDogItem"/>
+          <include name="tearDown"/>
+          <include name="testAddDogToCart"/>
+          <include name="setUp"/>
+          <include name="testNavigateToDogsCategory"/>
+          <include name="testSelectBulldogProduct"/>
+        </methods>
+      </class> <!-- tc_buyDogs -->
+    </classes>
+  </test> <!-- Test2(failed) -->
+  <test thread-count="5" name="Test3(failed)" verbose="0">
+    <classes>
+      <class name="tc_buyCats">
+        <methods>
+          <include name="testNavigateToCatsCategory"/>
+          <include name="setUp"/>
+          <include name="testAddCatToCart"/>
+          <include name="tearDown"/>
+          <include name="testSelectManxProduct"/>
+          <include name="testSelectCatItem"/>
+        </methods>
+      </class> <!-- tc_buyCats -->
+    </classes>
+  </test> <!-- Test3(failed) -->
+</suite> <!-- Failed suite [Suite] -->
