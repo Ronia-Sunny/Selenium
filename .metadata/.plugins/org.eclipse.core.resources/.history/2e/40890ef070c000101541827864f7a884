@@ -1,0 +1,27 @@
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.edge.EdgeDriver;
+
+public class Excercise_1 {
+
+	public static void main(String[] args) 
+	{
+		// TODO Auto-generated method stub
+		WebDriver driver = new EdgeDriver();
+		driver.get("https://www.advantageonlineshopping.com/#/");
+		String actTitle = driver.getTitle();
+		String expTitle = "Advantage Shopping";  
+		if (actTitle.equals(expTitle)) 
+		{
+		      System.out.println("Title verification PASSED: " + actTitle);
+		}
+		else 
+		{
+		      System.out.println("Title verification FAILED");
+		      driver.close();
+		}
+	}
+}
+
+

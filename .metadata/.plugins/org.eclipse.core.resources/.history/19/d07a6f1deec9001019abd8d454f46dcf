@@ -1,0 +1,66 @@
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+import java.time.Duration;
+
+public class RegistrationPage {
+
+    private WebDriver driver;
+
+    // Locators
+    private By firstNameField = By.id("firstName");
+    private By lastNameField = By.id("lastName");
+    private By emailField = By.id("email");
+    private By passwordField = By.id("password");
+    private By confirmPasswordField = By.id("confirmPassword");
+    private By submitButton = By.id("submit");
+    private By errorMessage = By.className("error-message");
+    private By successMessage = By.id("successMessage");
+    private By loginPageLink = By.linkText("Login");
+
+    public RegistrationPage(WebDriver driver) {
+        this.driver = driver;
+    }
+
+    // Navigate to registration page
+    public void navigateToRegistrationPage() {
+        driver.get("http://www.advantageonlineshopping.com/registration");
+    }
+
+    // Enter registration details
+    public void enterRegistrationDetails(String firstName, String lastName, String email, String password, String confirmPassword) {
+        driver.findElement(firstNameField).sendKeys(firstName);
+        driver.findElement(lastNameField).sendKeys(lastName);
+        driver.findElement(emailField).sendKeys(email);
+        driver.findElement(passwordField).sendKeys(password);
+        driver.findElement(confirmPasswordField).sendKeys(confirmPassword);
+    }
+
+    // Submit the registration form
+    public void submitRegistrationForm() {
+        driver.findElement(submitButton).click();
+    }
+
+    // Wait for and get the error message
+    public String getErrorMessage() {
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        WebElement errorMsg = wait.until(ExpectedConditions.visibilityOfElementLocated(errorMessage));
+        return errorMsg.getText();
+    }
+
+    // Wait for and get the success message
+    public String getSuccessMessage() {
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        WebElement message = wait.until(ExpectedConditions.visibilityOfElementLocated(successMessage));
+        return message.getText();
+    }
+
+    // Check if redirected to the login page
+    public boolean isRedirectedToLoginPage() {
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        WebElement loginPageLinkElement = wait.until(ExpectedConditions.visibilityOfElementLocated(loginPageLink));
+        return loginPageLinkElement.isDisplayed();
+    }
+}

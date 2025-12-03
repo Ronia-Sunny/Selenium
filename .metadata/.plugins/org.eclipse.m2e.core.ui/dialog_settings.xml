@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Selenium Demo\apiTestDemo\features\post.feature"/>
+			<item value="C:\Selenium Demo\Capstone_Project\src\test\java\pageObjects\TabletListPage.java"/>
+			<item value="C:\Selenium Demo\bdd_google\src\stepdefinition\tc1_testing.java"/>
+			<item value="C:\Selenium Demo\testngdemo\src\testngdemo\gridDemo.java"/>
+			<item value="C:\Selenium Demo\demomaven\src\test\java\testng.xml"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="karate"/>
+			<item value="apiTestDemo"/>
+			<item value="Capstone_Project"/>
+			<item value="CapstoneProject"/>
+			<item value="maven_cucumber_junit"/>
+			<item value="MavenExtentReportsEx2"/>
+			<item value="Mavenextentreports"/>
+			<item value="Maven_ex1"/>
+			<item value="demomaven"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="karate"/>
+			<item value="apiTestDemo"/>
+			<item value="Capstone_Project"/>
+			<item value="CapstoneProject"/>
+			<item value="maven_cucumber_junit"/>
+			<item value="MavenExtentReportsEx2"/>
+			<item value="Mavenextentreports"/>
+			<item value="Maven_ex1"/>
+			<item value="demomaven"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

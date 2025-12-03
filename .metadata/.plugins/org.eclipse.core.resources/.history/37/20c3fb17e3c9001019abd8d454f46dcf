@@ -1,0 +1,66 @@
+package pageObjects;
+
+
+	import org.openqa.selenium.By;
+	import org.openqa.selenium.WebDriver;
+	import org.openqa.selenium.WebElement;
+
+	public class RegistrationPage {
+
+	    private WebDriver driver;
+
+	    // Locators
+	    private By firstNameField = By.id("firstName");
+	    private By lastNameField = By.id("lastName");
+	    private By emailField = By.id("email");
+	    private By passwordField = By.id("password");
+	    private By confirmPasswordField = By.id("confirmPassword");
+	    private By submitButton = By.id("submit");
+	    private By errorMessage = By.className("error-message");
+	    private By successMessage = By.id("successMessage");
+	    private By loginPageLink = By.linkText("Login");
+
+	    public RegistrationPage(WebDriver driver) {
+	        this.driver = driver;
+	    }
+
+	  
+	    public void navigateToRegistrationPage() {
+	        driver.get("http://www.advantageonlineshopping.com/registration");
+	    }
+
+	    
+	    public void enterRegistrationDetails(String firstName, String lastName, String email, String password, String confirmPassword) {
+	        driver.findElement(firstNameField).sendKeys(firstName);
+	        driver.findElement(lastNameField).sendKeys(lastName);
+	        driver.findElement(emailField).sendKeys(email);
+	        driver.findElement(passwordField).sendKeys(password);
+	        driver.findElement(confirmPasswordField).sendKeys(confirmPassword);
+	    }
+
+	   
+	    public void submitRegistrationForm() {
+	        driver.findElement(submitButton).click();
+	    }
+
+	   
+	    public boolean isRedirectedToLoginPage() {
+	        WebElement loginPageLinkElement = driver.findElement(loginPageLink);
+	        return loginPageLinkElement.isDisplayed();
+	    }
+
+	   
+	    public String getSuccessMessage() {
+	        WebElement message = driver.findElement(successMessage);
+	        return message.getText();
+	    }
+
+	    
+	    public String getErrorMessage() {
+	        WebElement message = driver.findElement(errorMessage);
+	        return message.getText();
+	    }
+	}
+
+
+

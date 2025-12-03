@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="org.testng.eclipse.launchconfig">
+    <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="org.testng.remote.RemoteTestNG"/>
+    <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="testngdemo"/>
+    <mapAttribute key="org.testng.eclipse.ALL_CLASS_METHODS">
+        <mapEntry key="calc" value="addNumbers"/>
+        <mapEntry key="calcTest" value="addNumbersTest"/>
+        <mapEntry key="e2_annotation" value="beforeTest;f;afterTest"/>
+        <mapEntry key="stringUtilityTest" value="findLengthTest"/>
+        <mapEntry key="tc10_annotation" value="beforeTest;f;afterTest"/>
+        <mapEntry key="tc11_annotation" value="tc2_login;beforeMethod;afterTest;afterMethod;tc1_register;beforeTest"/>
+        <mapEntry key="tc1_annotation" value="beforeTest;afterTest;f"/>
+        <mapEntry key="tc3_priority" value="login;logout;createOrder"/>
+        <mapEntry key="tc4_dependsonMethods" value="login;createOrder"/>
+        <mapEntry key="tc5_annotations" value="beforeMethod;tc1;afterMethod;tc2"/>
+        <mapEntry key="tc6_annotations" value="tc1;beforeMethod;tc2;afterMethod"/>
+        <mapEntry key="tc7" value="f;dp"/>
+        <mapEntry key="tc9_dataprovider" value="dp;f"/>
+        <mapEntry key="testOne" value="f"/>
+        <mapEntry key="testTwo" value="f"/>
+    </mapAttribute>
+    <listAttribute key="org.testng.eclipse.CLASS_TEST_LIST">
+        <listEntry value="tc5_annotations"/>
+        <listEntry value="tc3_priority"/>
+        <listEntry value="testOne"/>
+        <listEntry value="tc10_annotation"/>
+        <listEntry value="tc6_annotations"/>
+        <listEntry value="tc7"/>
+        <listEntry value="tc9_dataprovider"/>
+        <listEntry value="tc4_dependsonMethods"/>
+        <listEntry value="tc11_annotation"/>
+        <listEntry value="testTwo"/>
+        <listEntry value="calcTest"/>
+        <listEntry value="e2_annotation"/>
+        <listEntry value="tc1_annotation"/>
+        <listEntry value="calc"/>
+        <listEntry value="stringUtilityTest"/>
+    </listAttribute>
+    <listAttribute key="org.testng.eclipse.METHOD_TEST_LIST"/>
+    <listAttribute key="org.testng.eclipse.PACKAGE_TEST_LIST"/>
+    <stringAttribute key="org.testng.eclipse.PRE_DEFINED_LISTENERS" value=""/>
+    <intAttribute key="org.testng.eclipse.TYPE" value="1"/>
+</launchConfiguration>

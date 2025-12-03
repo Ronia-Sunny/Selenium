@@ -1,0 +1,10 @@
+//in JpetStore Register Now page , ensure the Enable my  list not been selected by default
+//print the no of values in the Fav category list box
+public class Excercise_8 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
